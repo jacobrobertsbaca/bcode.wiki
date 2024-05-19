@@ -19,9 +19,9 @@ To use `bcode` in your section, sign in through Google or GitHub at [106a.vercel
 **Groups** | How many groups to create. For example, if you have 8 sectionees and want to place 2 people to a group, choose 4. | 4
 **Lock Room** | If checked, this prevents guests from making changes to the room. You can use this to stop your students from making changes when it's time to come back together as a section. | —
 
-We recommend following the above steps **before** your section starts. All of the above (except for the code) can be changed after the room has been created, so don't feel too attached to any particular settings. Once you're doing setting the room up, click **Save**.
+We recommend following the above steps **before** your section starts. All of the above (except for the code) can be changed after the room has been created, so don't feel too attached to any particular settings. Once you're done setting the room up, click **Save**.
 
-After creating the room, you'll see all the groups code all at once on the dashboard. To see what students will see when joining the room, click <img src="img/visit.png" height="20px" alt="An image of the visit button used to visit a room." style="display: inline;">. Click <img src="img/code.png" height="20px" alt="An image of the code button used to show the link and QR code for a room." style="display: inline;"> to share the link and QR code with students. Finally, click <img src="img/dots.png" height="20px" alt="An image of the icon used to modify an existing room." style="display: inline;"> to edit or delete the room you created.
+After creating the room, you'll see all the groups' code all at once on the dashboard. To see what students will see when joining the room, click <img src="img/visit.png" height="20px" alt="An image of the visit button used to visit a room." style="display: inline;">. Click <img src="img/code.png" height="20px" alt="An image of the code button used to show the link and QR code for a room." style="display: inline;"> to share the link and QR code with students. Finally, click <img src="img/dots.png" height="20px" alt="An image of the icon used to modify an existing room." style="display: inline;"> to edit or delete the room you created.
 
 ## Feedback
 
