@@ -12,8 +12,8 @@ To use `bcode` in your section, sign in through Google or GitHub at [106a.vercel
 
 |Option|Description|Example|
 |----|----|----|
-**Name** | This is the name student's will see when joining the room. Choose something relevant to the topic you're teaching | Week 5: Graphics
-**Code** | This customizes the end of the URL students will use to connect to the room. Shorter is better, as students will have to type this out! | `wk5-graphics`
+**Name** | The name students will see when joining the room. Choose something relevant to the topic you're teaching | Week 5: Graphics
+**Code** | Customizes the end of the URL students will use to join the room. Shorter is better, as students will have to type this out! | `wk5-graphics`
 **Language** | Determines which language to use for syntax highlighting. | Python
 **Starter Code** | Each group will begin with this starter code. Feel free to copy-and-paste from the section handout. | ```def make_recipe(recipe, pantry): pass```
 **Groups** | How many groups to create. For example, if you have 8 sectionees and want to place 2 people to a group, choose 4. | 4
