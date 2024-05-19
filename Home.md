@@ -6,4 +6,4 @@
 
 ## Creating a Room
 
-To use `bcode` in your section, sign in through Google or GitHub at [106a.vercel.app](https://106a.vercel.app). Then click <img src="img/plus.png" alt="An image of the plus icon used to create a new room." style="display: inline; width: 20px; height: 20px; transform: translate(0, 4px)"> to create a new room.
+To use `bcode` in your section, sign in through Google or GitHub at [106a.vercel.app](https://106a.vercel.app). Then click <img src="img/plus.png" width="20px" alt="An image of the plus icon used to create a new room." style="display: inline; transform: translate(0, 4px)"> to create a new room.
