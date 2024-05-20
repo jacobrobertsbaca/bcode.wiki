@@ -25,5 +25,7 @@ After creating the room, you'll see each group's code all at once on the dashboa
 
 ## Feedback
 
-If you encounter an issue or want to leave a suggestion, [create an issue](https://github.com/jacobrobertsbaca/bcode/issues/new) on GitHub! 
+Let us know how it went for your section by filling out this [short feedback form](https://forms.gle/otCgjqxYtjqEK4yH9).
+
+If you encountered a bug, [create an issue](https://github.com/jacobrobertsbaca/bcode/issues/new) on GitHub! 
 
